@@ -1,0 +1,30 @@
+/* Lantern Labyrinth page frame: the canvas carries the whole game. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #050b18; }
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  overflow: hidden;
+}
+#stage { position: relative; line-height: 0; }
+#game {
+  width: min(100vw, calc(100vh * 16 / 9));
+  height: auto;
+  display: block;
+  background: #081226;
+  box-shadow: 0 0 90px rgba(20, 184, 166, 0.22), 0 0 0 1px #173a5e;
+  cursor: crosshair;
+}
+#fallback {
+  position: absolute;
+  inset: auto 0 12px 0;
+  margin: 0;
+  text-align: center;
+  color: #7dd3fc;
+  font-size: 14px;
+  line-height: 1.4;
+  pointer-events: none;
+  opacity: 0;
+}
